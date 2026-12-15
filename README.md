@@ -43,11 +43,9 @@ These are discussed in Section 5.5 of the thesis:
 
 Python 3.10 or later is recommended.
 
-```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
-pip install -r requirements.txt
-jupyter notebook
+```
+git clone https://github.com/W-ayivi/critical-transport-junctions-austria.git
+cd critical-transport-junctions-austria
 ```
 
 The thesis results were produced with OSMnx 2.0.7. The v2 notebook also imports PyTorch, which is used only to report the available device and does not affect any results.
